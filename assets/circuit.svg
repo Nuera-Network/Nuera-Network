@@ -87,7 +87,7 @@
 <path class="run" pathLength="100" d="M690 365L740 365.1" style="animation-delay:-1.2s"/>
 
 <!-- Python: code editor -->
-<g fill="#ff6b8a"><circle cx="62" cy="242" r="5"/><circle cx="80" cy="242" r="5" fill="#ffd166"/><circle cx="98" cy="242" r="5" fill="#55f9a4"/></g>
+<g fill="#ff6b8a"></g>
 <g font-family="JB,monospace" font-size="15" fill="#dce6ff" xml:space="preserve">
   <text class="code" x="62" y="292"><tspan fill="#b69cff">class</tspan> Void:</text>
   <text class="code" x="96" y="320" style="animation-delay:.4s">builds = <tspan fill="#72f5d0">"Nuera Network"</tspan></text>
