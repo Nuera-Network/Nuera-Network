@@ -6,7 +6,7 @@
   <a href="#toolkit"><strong>My toolkit</strong></a>
 </p>
 
-I build web apps and AI assistants. My favorite part is testing the cases that are easy to miss, like two people signing in on the same computer or a model trying to book a meeting before it checks the calendar.
+Engineering intelligent systems. Exploring the unknown across AI, science, and technology. Turning complex problems into meaningful innovations.
 
 ## Predict the output
 
