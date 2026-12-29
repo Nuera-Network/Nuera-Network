@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620" role="img" aria-labelledby="title desc" xmlns:c2pa="http://c2pa.org/manifest">
-<title id="title">Zaid Shaikh · Nuera Network</title>
-<desc id="desc">Zaid Shaikh builds with Python, applied AI and web development. A code editor, a neural network and a web page are linked by moving signals.</desc>
+<title id="title">Void · Nuera Network</title>
+<desc id="desc">Void builds with Python, applied AI and web development. A code editor, a neural network and a web page are linked by moving signals.</desc>
 <defs>
   <radialGradient id="bg" cx=".8" cy=".15" r="1">
     <stop stop-color="#222a63"/><stop offset=".45" stop-color="#0c1130"/><stop offset="1" stop-color="#050711"/>
@@ -89,7 +89,7 @@
 <!-- Python: code editor -->
 <g fill="#ff6b8a"></g>
 <g font-family="JB,monospace" font-size="15" fill="#dce6ff" xml:space="preserve">
-  <text class="code" x="62" y="292"><tspan fill="#b69cff">class</tspan> Zaid Shaikh:</text>
+  <text class="code" x="62" y="292"><tspan fill="#b69cff">class</tspan> Void:</text>
   <text class="code" x="96" y="320" style="animation-delay:.4s">builds = <tspan fill="#72f5d0">"Nuera Network"</tspan></text>
   <text class="code" x="96" y="348" style="animation-delay:.8s">loves = [<tspan fill="#72f5d0">"AI"</tspan>, <tspan fill="#72f5d0">"web"</tspan>]</text>
   <text class="code" x="96" y="404" style="animation-delay:1.2s"><tspan fill="#b69cff">def</tspan> <tspan fill="#6fc8ff">create</tspan>(self, idea):</text>
