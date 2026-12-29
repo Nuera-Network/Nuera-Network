@@ -1,4 +1,4 @@
-![Hi, I’m Void · Nuera Network · Python, applied AI and web development](assets/header.svg)
+![Hi, I’m Void · Nuera Network · Python, applied AI and web development](assets/circuit.svg)
 
 <p align="center">
   <a href="#predict-the-output"><strong>Try a puzzle</strong></a> &nbsp; · &nbsp;
