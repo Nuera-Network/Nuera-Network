@@ -112,7 +112,7 @@
 
 <!-- Web: page assembling itself -->
 <rect x="760" y="234" width="260" height="20" rx="10" fill="#1a2450"/>
-<text x="890" y="249" font-family="JB,monospace" font-size="12" text-anchor="middle" fill="#9fb4ea">localhost:8000</text>
+<text x="890" y="249" font-family="JB,monospace" font-size="12" text-anchor="middle" fill="#9fb4ea"></text>
 <g>
   <rect class="build" x="764" y="274" width="252" height="70" rx="10" fill="url(#hue)"/>
   <g class="build" style="animation-delay:.4s" fill="#0a0f26"><rect x="782" y="292" width="130" height="11" rx="5"/><rect x="782" y="315" width="86" height="7" rx="3" opacity=".6"/></g>
