@@ -1,60 +1,57 @@
 ![Nuera Network · Python, web development and applied AI](assets/header.svg)
 
-I build web apps with Python and experiment with AI assistants. My favourite part is the handoff between a model and the code that checks its answer.
+[**Selected work**](#selected-work) &nbsp; / &nbsp; [**Engineering toolkit**](#engineering-toolkit) &nbsp; / &nbsp; [**Design challenge**](#design-challenge)
 
-[Explore the labs](#explore-the-labs) · [Try a debugging question](#try-a-debugging-question) · [Skills and interests](#skills-and-interests)
+I build Python web applications and AI assistants. I’m particularly interested in what happens when a tool times out, a database write is still in progress, or two users try to access the same record.
 
-## Explore the labs
+## Selected work
 
-Three ways to work through my [LLM engineering exercises](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065). Each lab includes examples and tests.
+### [LLM engineering with Python](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065)
 
-| Start with a question | Open the code |
+**22 exercises** &nbsp; · &nbsp; **3 labs** &nbsp; · &nbsp; **Offline tests**
+
+A progression from a single prompt to an assistant that calls Python functions. Each example pairs a specific engineering question with code you can inspect.
+
+| Focus | Example | Engineering question |
+| --- | --- | --- |
+| Prompt design | [Review classifier](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065/blob/main/Lab%203/exercise2_review_classifier.py) | How do I constrain the answer to a useful label? |
+| Data validation | [Support ticket workflow](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065/blob/main/Lab%205/exercise1_review_to_ticket.py) | What should the next stage receive? |
+| Tool calling | [Order lookup](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065/blob/main/Lab%206/exercise1_order_lookup.py) | How does Python check and execute a model's request? |
+| Async Python | [Stock tool](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065/blob/main/Lab%206/exercise5_async_stock.py) | How can one tool support sync and async execution? |
+
+[Run the offline tests →](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065#run-the-tests-offline) &nbsp; · &nbsp; [Explore the test cases](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065/blob/main/Lab%206/tests/test_lab6.py)
+
+### [Text classification with PyTorch](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065/blob/main/RNN_LSTM.py)
+
+A small experiment with recurrent networks. Follow a sentence from vocabulary lookup to an RNN or LSTM prediction, then compare the training results with predictions on new sentences.
+
+## Engineering toolkit
+
+| Area | Tools and practices |
 | --- | --- |
-| How do I turn a customer review into a useful label? | [01 · Prompt design](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065/tree/main/Lab%203) |
-| How do I pass structured data between model calls? | [02 · Validated workflows](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065/tree/main/Lab%205) |
-| How does a model use a Python function to look up an order? | [03 · Tool calling](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065/tree/main/Lab%206) |
+| Backend | Python, Django, FastAPI, SQL, PostgreSQL |
+| Frontend | JavaScript, TypeScript, React, Next.js |
+| Applied AI | LangChain, LangGraph, Groq, Pydantic, PyTorch |
+| Testing and delivery | pytest, Playwright, GitHub Actions, Docker |
 
-## Try a debugging question
+**Currently exploring** how to evaluate tool calls, preserve session privacy and make database-backed workflows recoverable after interruptions.
 
-A customer asks **“Where’s my order?”** The assistant replies **“It shipped yesterday.”** The order lookup timed out. What would you change?
+## Design challenge
+
+A customer asks **“Where’s my order?”** The lookup times out. The assistant replies **“It shipped yesterday.”** What would you change?
 
 <details>
-<summary><strong>A.</strong> Ask the model to sound less certain</summary>
+<summary><strong>A</strong> &nbsp; Ask the model to sound less certain</summary>
 
-That changes the wording. The assistant still has no shipping record. What should happen when a lookup fails?
+“Your order probably shipped yesterday” still invents a shipment. The missing piece is a confirmed result from the order service.
 
 </details>
 
 <details>
-<summary><strong>B.</strong> Check the tool result before generating a status</summary>
+<summary><strong>B</strong> &nbsp; Require a successful lookup before stating a status</summary>
 
-That’s the approach I’d take. Handle timeouts separately, tell the customer the status is unavailable, and offer to retry. I’d add a test that simulates a timeout and checks that no delivery date appears.
+I’d represent a timeout separately from a missing order. When the lookup times out, the application can say “I couldn’t retrieve the order status. Please try again.” A regression test should verify that no shipping date appears in that response.
 
-[Explore the order lookup exercise](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065/blob/main/Lab%206/exercise1_order_lookup.py)
-
-</details>
-
-## Skills and interests
-
-<details open>
-<summary><strong>Applied AI</strong> · Python, LangChain, Groq, Pydantic</summary>
-
-I work with prompt templates, structured outputs and tool calls. I’m interested in testing how assistants handle incomplete or conflicting information.
-
-</details>
-
-<details>
-<summary><strong>Web development</strong> · Django, JavaScript, HTML, CSS, SQL</summary>
-
-I like building searchable catalogues, interactive maps and dashboards where buyers and administrators have different permissions.
-
-</details>
-
-<details>
-<summary><strong>Testing and automation</strong> · Git, GitHub Actions, Python tests</summary>
-
-I’m interested in reproducible setup, regression tests and checks that catch mistakes before a change reaches users.
-
-[Browse the tool-calling tests](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065/blob/main/Lab%206/tests/test_lab6.py)
+[Inspect the order tool](https://github.com/Nuera-Network/Zaid_Shaikh_GenAI_LLM_Engineering_SCFP125065/blob/main/Lab%206/exercise1_order_lookup.py)
 
 </details>
