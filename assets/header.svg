@@ -1,33 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224" role="img" aria-labelledby="title desc">
-<title id="title">Nuera Network</title>
-<desc id="desc">Python, web development and applied AI. A stylized N connects a network of dots.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title desc">
+<title id="title">Hi, I’m Void · Nuera Network</title>
+<desc id="desc">Python, applied AI and web development. Signals travel across three layers of a floating circuit board.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2=".38"><stop stop-color="#101822"/><stop offset="1" stop-color="#103438"/></linearGradient>
- <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94d6da" opacity=".24"/></pattern>
+  <radialGradient id="night" cx=".77" cy=".45" r=".77">
+    <stop stop-color="#143956"/><stop offset=".48" stop-color="#101d35"/><stop offset="1" stop-color="#080e1e"/>
+  </radialGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2=".25">
+    <stop stop-color="#9781ff"/><stop offset=".48" stop-color="#90c6ff"/><stop offset="1" stop-color="#55f9d4"/>
+  </linearGradient>
+  <linearGradient id="glass" x1=".2" x2=".85" y2=".73">
+    <stop stop-color="#3f458c"/><stop offset=".62" stop-color="#16365d"/><stop offset="1" stop-color="#186078"/>
+  </linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle r="1.4" cx="12" cy="12" fill="#9bb5ef" opacity=".27"/>
+  </pattern>
+  <linearGradient id="fade"><stop offset=".4"/><stop offset=".66" stop-color="white"/></linearGradient>
+  <mask id="grid"><rect width="1080" height="300" fill="url(#fade)"/></mask>
+  <filter id="glow" x="-100%" width="300%" y="-100%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+  <clipPath id="frame"><rect width="1080" height="300" rx="22"/></clipPath>
+  <path id="plate" d="M-138 -6 -12 -67 Q0 -73 12 -67 L138 -6 Q150 0 138 6 L12 67 Q0 73 -12 67 L-138 6 Q-150 0 -138 -6Z"/>
+  <g id="layer">
+    <use href="#plate" y="9" fill="#0e1938" stroke="url(#rim)" stroke-width="1.8"/>
+    <use href="#plate" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.5"/>
+    <path d="M-122 0 0 -59 122 0 0 59Z" fill="none" stroke="#c5daff" opacity=".3"/>
+  </g>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { animation: flow 6s linear infinite }
+      .lift { animation: float 6s ease-in-out infinite }
+      .blink { animation: cursor 2.5s ease-in-out infinite }
+    }
+    @keyframes flow { to { stroke-dashoffset: -360 } }
+    @keyframes float { 50% { transform: translateY(-8px) } }
+    @keyframes cursor { 50% { opacity: .22 } }
+  </style>
 </defs>
-<rect width="1000" height="224" rx="19" fill="url(#bg)"/>
-<rect x="605" width="390" height="220" fill="url(#dots)"/>
-<g fill="#92f6cf" font-family="monospace" font-size="17" letter-spacing="3">
-<path d="M52 41l9 8-9 8M68 57h12" stroke="#92f6cf" stroke-width="3" fill="none"/>
-<text x="95" y="55">DEVELOPER PROFILE</text>
-<text x="52" y="182" fill="#c2d7df" letter-spacing="1">PYTHON  /  WEB  /  APPLIED AI</text>
+<g clip-path="url(#frame)">
+<rect width="1080" height="300" fill="url(#night)"/>
+<rect width="1080" height="300" fill="url(#dots)" mask="url(#grid)"/>
+<g transform="translate(825 0)">
+  <path d="M-320 300 -195 239 -195 210 -86 157" stroke="#a498ff" fill="none" opacity=".42" stroke-width="1.6"/>
+  <path d="M-320 300 -195 239 -195 210 -86 157" class="pulse" style="animation-delay:-0.00s" stroke="#c3bcff" fill="none" stroke-dasharray="14 166" stroke-width="3" stroke-linecap="round" stroke-dashoffset="0"/>
+  <path d="M-230 310 -177 284 -177 251 -68 198" stroke="#a498ff" fill="none" opacity=".42" stroke-width="1.6"/>
+  <path d="M-230 310 -177 284 -177 251 -68 198" class="pulse" style="animation-delay:-2.33s" stroke="#c3bcff" fill="none" stroke-dasharray="14 166" stroke-width="3" stroke-linecap="round" stroke-dashoffset="47"/>
+  <path d="M-275 -10 -192 31 -192 84 -80 139" stroke="#a498ff" fill="none" opacity=".42" stroke-width="1.6"/>
+  <path d="M-275 -10 -192 31 -192 84 -80 139" class="pulse" style="animation-delay:-4.66s" stroke="#c3bcff" fill="none" stroke-dasharray="14 166" stroke-width="3" stroke-linecap="round" stroke-dashoffset="94"/>
+  <path d="M-155 -12 -155 32 -44 86" stroke="#a498ff" fill="none" opacity=".42" stroke-width="1.6"/>
+  <path d="M-155 -12 -155 32 -44 86" class="pulse" style="animation-delay:-0.99s" stroke="#c3bcff" fill="none" stroke-dasharray="14 166" stroke-width="3" stroke-linecap="round" stroke-dashoffset="141"/>
+  <path d="M86 157 192 105 192 71 301 18" stroke="#73ebe0" fill="none" opacity=".42" stroke-width="1.6"/>
+  <path d="M86 157 192 105 192 71 301 18" class="pulse" style="animation-delay:-3.32s" stroke="#85ffdc" fill="none" stroke-dasharray="14 166" stroke-width="3" stroke-linecap="round" stroke-dashoffset="188"/>
+  <path d="M90 174 210 115 210 90 290 51" stroke="#73ebe0" fill="none" opacity=".42" stroke-width="1.6"/>
+  <path d="M90 174 210 115 210 90 290 51" class="pulse" style="animation-delay:-5.65s" stroke="#85ffdc" fill="none" stroke-dasharray="14 166" stroke-width="3" stroke-linecap="round" stroke-dashoffset="235"/>
+  <path d="M108 210 179 245 179 274 266 317" stroke="#73ebe0" fill="none" opacity=".42" stroke-width="1.6"/>
+  <path d="M108 210 179 245 179 274 266 317" class="pulse" style="animation-delay:-1.98s" stroke="#85ffdc" fill="none" stroke-dasharray="14 166" stroke-width="3" stroke-linecap="round" stroke-dashoffset="282"/>
+  <path d="M67 223 141 259 141 315" stroke="#73ebe0" fill="none" opacity=".42" stroke-width="1.6"/>
+  <path d="M67 223 141 259 141 315" class="pulse" style="animation-delay:-4.31s" stroke="#85ffdc" fill="none" stroke-dasharray="14 166" stroke-width="3" stroke-linecap="round" stroke-dashoffset="329"/>
+  <use href="#layer" y="205"/>
+  <use href="#layer" y="151"/>
+  <g stroke="#9cf4ff" stroke-dasharray="3 5" stroke-width="1.7">
+    <path d="M-133 100v100 M133 100v100 M0 165v107" opacity=".65"/>
+  </g>
+  <g class="lift">
+    <use href="#layer" y="97"/>
+    <g transform="translate(0 97)">
+      <path d="M-82 0 -42 -20 -42 20 42 -20 42 20 82 0" stroke="#77ffe2" stroke-width="9" fill="none" filter="url(#glow)"/>
+      <path d="M-82 0 -42 -20 -42 20 42 -20 42 20 82 0" stroke="#a2fff1" stroke-width="4" stroke-linejoin="round" fill="none"/>
+      <circle cx="-82" cy="0" r="6" stroke="#92ffdf" fill="#113353" stroke-width="3"/>
+      <circle cx="-42" cy="-20" r="6" stroke="#92ffdf" fill="#113353" stroke-width="3"/>
+      <circle cx="-42" cy="20" r="6" stroke="#92ffdf" fill="#113353" stroke-width="3"/>
+      <circle cx="42" cy="-20" r="6" stroke="#92ffdf" fill="#113353" stroke-width="3"/>
+      <circle cx="42" cy="20" r="6" stroke="#92ffdf" fill="#113353" stroke-width="3"/>
+      <circle cx="82" cy="0" r="6" stroke="#92ffdf" fill="#113353" stroke-width="3"/>
+    </g>
+  </g>
 </g>
-<text x="48" y="135" fill="#faf9f3" font-family="Arial, sans-serif" font-weight="700" font-size="68" letter-spacing="-3">Nuera Network</text>
-<g stroke="#6fcbb6" stroke-width="1.5" fill="none">
-<path opacity=".47" d="M929 112 L876.5 190.8083117443839 L824 112Z"/>
-<path opacity=".47" d="M876.5 190.8083117443839 L771.5 190.80831174438393 L824 112Z"/>
-<path opacity=".47" d="M771.5 190.80831174438393 L719 112.00000000000001 L824 112Z"/>
-<path opacity=".47" d="M719 112.00000000000001 L771.5 33.191688255616114 L824 112Z"/>
-<path opacity=".47" d="M771.5 33.191688255616114 L876.5 33.191688255616086 L824 112Z"/>
-<path opacity=".47" d="M876.5 33.191688255616086 L929 112 L824 112Z"/>
-<circle cx="824" cy="112" r="105" opacity=".3"/>
-<circle cx="824" cy="112" r="66" fill="#112730"/>
-<path stroke="#92f6cf" stroke-width="10" d="M794 146 V78 L854 146 V78" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(60 0)">
+  <path d="M2 58l11 10 -11 10" stroke="#68ffce" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path class="blink" d="M18 78h16" stroke="#68ffce" stroke-width="4"/>
+  <text x="52" y="77" fill="#81fbdc" font-size="26" font-family="Consolas,monospace">Hi, I’m Void</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="-3" y="167" font-weight="700" font-size="78" letter-spacing="-3.5" fill="#f5f8ff">Nuera Network</text>
+    <text x="1" y="232" font-size="28" fill="#c3d5f4">Python<tspan fill="#64e4cd">  ·  </tspan>Applied AI<tspan fill="#64e4cd">  ·  </tspan>Web development</text>
+  </g>
 </g>
-<circle cx="929" cy="112" r="6" fill="#92f6cf"/>
-<circle cx="876.5" cy="190.8083117443839" r="4" fill="#ffbb76"/>
-<circle cx="771.5" cy="190.80831174438393" r="6" fill="#92f6cf"/>
-<circle cx="719" cy="112.00000000000001" r="4" fill="#ffbb76"/>
-<circle cx="771.5" cy="33.191688255616114" r="6" fill="#92f6cf"/>
-<circle cx="876.5" cy="33.191688255616086" r="4" fill="#ffbb76"/>
+</g>
 </svg>
